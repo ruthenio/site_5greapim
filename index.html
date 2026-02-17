@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5º Grupo Escoteiro do Ar Pinto Martins</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .header {
+            background-color: #0056b3; /* Cor primária do escotismo (azul) */
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+        }
+        .header .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        .header nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+        .header nav ul li {
+            margin-left: 20px;
+        }
+        .header nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1542382697-3f33061299c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNTc5fDB8MXxzZWFyY2h8MTF8fGNoaWxkcmVuJTIwcGxheWluZyUyMGZvcmVzdHxlbnwwfHx8fDE3MDkwMTQ4MjM&ixlib=rb-4.0.3&q=80&w=1080') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 8rem 2rem;
+            height: 400px; /* Altura fixa para o banner */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+        .hero .cta-button {
+            background-color: #28a745; /* Cor de destaque (verde) */
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.2rem;
+            transition: background-color 0.3s ease;
+        }
+        .hero .cta-button:hover {
+            background-color: #218838;
+        }
+        .section {
+            padding: 4rem 5%;
+            margin-bottom: 2rem;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .section h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #0056b3;
+            margin-bottom: 3rem;
+        }
+        .about-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+        }
+        .about-content div {
+            flex: 1;
+            min-width: 300px;
+        }
+        .about-content img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        .how-to-join-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+        .how-to-join-grid .card {
+            background-color: #e9f7ef;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .how-to-join-grid .card h3 {
+            color: #0056b3;
+        }
+        .news-events-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .news-events-grid .item {
+            background-color: #f9f9f9;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+        .news-events-grid .item h3 {
+            color: #0056b3;
+            margin-top: 0;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+        .gallery-grid img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .contact-form input,
+        .contact-form textarea {
+            padding: 0.8rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        .contact-form button {
+            background-color: #0056b3;
+            color: white;
+            padding: 1rem;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .contact-form button:hover {
+            background-color: #004494;
+        }
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+        .footer a {
+            color: #28a745;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">5º GE Pinto Martins</div>
+        <nav>
+            <ul>
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#sobre-nos">Sobre Nós</a></li>
+                <li><a href="#como-participar">Como Participar</a></li>
+                <li><a href="#noticias-eventos">Notícias</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <h1>Aventura Escoteira Espera por Você!</h1>
+        <p>Junte-se ao 5º Grupo Escoteiro do Ar Pinto Martins e descubra um mundo de aprendizado, amizade e desafios.</p>
+        <a href="#como-participar" class="cta-button">Seja um Escoteiro!</a>
+    </section>
+
+    <section id="sobre-nos" class="section">
+        <h2>Sobre o 5º GE Pinto Martins</h2>
+        <div class="about-content">
+            <div>
+                <h3>Nossa História e Valores</h3>
+                <p>O 5º Grupo Escoteiro do Ar Pinto Martins, localizado em Fortaleza, tem uma rica história dedicada a formar jovens líderes e cidadãos conscientes. Fundado em [Ano de Fundação - Ex: 19XX], seguimos os princípios do Movimento Escoteiro, com foco no desenvolvimento físico, intelectual, social, espiritual e afetivo.</p>
+                <p>No Escotismo do Ar, a paixão pela aviação e pelo espaço se une aos valores escoteiros de honra, lealdade e serviço ao próximo. Nossas atividades proporcionam experiências únicas de aprendizado e aventura.</p>
+            </div>
+            <img src="https://via.placeholder.com/400x300?text=Escoteiros+do+Ar" alt="Grupo Escoteiro do Ar">
+        </div>
+    </section>
+
+    <section id="como-participar" class="section">
+        <h2>Como Participar</h2>
+        <p style="text-align: center; margin-bottom: 2rem;">Descubra a faixa etária ideal para você ou seu filho e venha fazer parte da nossa aventura!</p>
+        <div class="how-to-join-grid">
+            <div class="card">
+                <h3>Lobinhos (6,5 a 10 anos)</h3>
+                <p>Brincadeiras, histórias e muitas descobertas. Aprenda em grupo com a Lei da Jângal.</p>
+            </div>
+            <div class="card">
+                <h3>Escoteiros (11 a 14 anos)</h3>
+                <p>Aventuras ao ar livre, acampamentos, técnicas escoteiras e desenvolvimento de liderança.</p>
+            </div>
+            <div class="card">
+                <h3>Seniores/Guias (15 a 17 anos)</h3>
+                <p>Grandes desafios, projetos comunitários e preparação para a vida adulta com autonomia.</p>
+            </div>
+            <div class="card">
+                <h3>Pioneiros (18 a 21 anos)</h3>
+                <p>Serviço à comunidade, grandes empreendimentos e aprofundamento do ideal escoteiro.</p>
+            </div>
+        </div>
+        <p style="text-align: center; margin-top: 3rem;">Interessado em se juntar a nós ou ser um voluntário? <a href="#contato" style="color: #0056b3; font-weight: bold;">Entre em Contato!</a></p>
+    </section>
+
+    <section id="noticias-eventos" class="section">
+        <h2>Últimas Notícias e Eventos</h2>
+        <div class="news-events-grid">
+            <div class="item">
+                <h3>Acampamento de Verão 2026</h3>
+                <p>Um resumo das atividades incríveis que tivemos no nosso último acampamento. Fotos em breve!</p>
+                <a href="noticias.html" style="color: #0056b3;">Leia Mais</a>
+            </div>
+            <div class="item">
+                <h3>Campanha de Arrecadação de Alimentos</h3>
+                <p>Nossos escoteiros arrecadaram [Número] kg de alimentos para a comunidade local. Parabéns a todos!</p>
+                <a href="noticias.html" style="color: #0056b3;">Leia Mais</a>
+            </div>
+            <div class="item">
+                <h3>Próxima Reunião do Grupo</h3>
+                <p>Fique atento à nossa próxima reunião no dia [Data] às [Hora].</p>
+                <a href="noticias.html" style="color: #0056b3;">Ver Calendário</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="section">
+        <h2>Nossa Galeria</h2>
+        <p style="text-align: center; margin-bottom: 2rem;">Momentos inesquecíveis das nossas aventuras e atividades.</p>
+        <div class="gallery-grid">
+            <img src="https://via.placeholder.com/300x200?text=Atividade+Escoteira+1" alt="Atividade Escoteira 1">
+            <img src="https://via.placeholder.com/300x200?text=Acampamento" alt="Acampamento">
+            <img src="https://via.placeholder.com/300x200?text=Construcao+Pioneira" alt="Construção Pioneira">
+            <img src="https://via.placeholder.com/300x200?text=Hasteamento+Bandeira" alt="Hasteamento da Bandeira">
+            <img src="https://via.placeholder.com/300x200?text=Jogos+Escoteiros" alt="Jogos Escoteiros">
+            <img src="https://via.placeholder.com/300x200?text=Escotismo+do+Ar" alt="Escotismo do Ar">
+        </div>
+        <p style="text-align: center; margin-top: 2rem;"><a href="galeria.html" style="color: #0056b3; font-weight: bold;">Ver Galeria Completa</a></p>
+    </section>
+
+    <section id="contato" class="section">
+        <h2>Fale Conosco</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Seu Nome" required>
+            <input type="email" placeholder="Seu E-mail" required>
+            <input type="text" placeholder="Assunto">
+            <textarea rows="5" placeholder="Sua Mensagem" required></textarea>
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+        <div style="text-align: center; margin-top: 2rem;">
+            <p><strong>Localização:</strong> [Endereço do Grupo em Fortaleza - Ex: Rua Exemplo, 123, Bairro]</p>
+            <p><strong>E-mail:</strong> <a href="mailto:contato@5gepintomartins.org.br" style="color: #0056b3;">contato@5gepintomartins.org.br</a></p>
+            <p><strong>Telefone:</strong> [Telefone de Contato - Ex: (85) 9XXXX-XXXX]</p>
+            <p>Siga-nos nas redes sociais:
+                <a href="#" style="color: #0056b3;">Facebook</a> |
+                <a href="#" style="color: #0056b3;">Instagram</a>
+            </p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 5º Grupo Escoteiro do Ar Pinto Martins. Todos os direitos reservados.</p>
+        <p>Desenvolvido com o espírito escoteiro | <a href="https://www.escoteiros.org.br/" target="_blank">Escoteiros do Brasil</a></p>
+    </footer>
+
+</body>
+</html>

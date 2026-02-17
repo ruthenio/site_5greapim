@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria - 5º Grupo Escoteiro do Ar Pinto Martins</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .header {
+            background-color: #0056b3; /* Cor primária do escotismo (azul) */
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+        }
+        .header .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        .header nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+        .header nav ul li {
+            margin-left: 20px;
+        }
+        .header nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .section {
+            padding: 4rem 5%;
+            margin-bottom: 2rem;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .section h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #0056b3;
+            margin-bottom: 3rem;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .gallery-grid img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            transition: transform 0.2s ease;
+        }
+        .gallery-grid img:hover {
+            transform: scale(1.02);
+        }
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+        .footer a {
+            color: #28a745;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">5º GE Pinto Martins</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="index.html#sobre-nos">Sobre Nós</a></li>
+                <li><a href="index.html#como-participar">Como Participar</a></li>
+                <li><a href="noticias.html">Notícias</a></li>
+                <li><a href="#">Galeria</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section">
+        <h2>Nossa Galeria de Fotos</h2>
+        <p style="text-align: center; margin-bottom: 2rem;">Reviva os momentos mais marcantes e as aventuras do 5º Grupo Escoteiro do Ar Pinto Martins!</p>
+        <div class="gallery-grid">
+            <img src="https://via.placeholder.com/400x300?text=Atividade+1+Acampamento" alt="Atividade Escoteira 1">
+            <img src="https://via.placeholder.com/400x300?text=Trilha+na+Natureza" alt="Trilha na Natureza">
+            <img src="https://via.placeholder.com/400x300?text=Construcao+Pioneira" alt="Construção Pioneira">
+            <img src="https://via.placeholder.com/400x300?text=Fogueira+Escoteira" alt="Fogueira Escoteira">
+            <img src="https://via.placeholder.com/400x300?text=Rapel+Aventura" alt="Rapel Aventura">
+            <img src="https://via.placeholder.com/400x300?text=Jogos+em+Equipe" alt="Jogos em Equipe">
+            <img src="https://via.placeholder.com/400x300?text=Culinaria+Mateira" alt="Culinária Mateira">
+            <img src="https://via.placeholder.com/400x300?text=Hasteamento+Bandeira" alt="Hasteamento da Bandeira">
+            <img src="https://via.placeholder.com/400x300?text=Aprendizado+Nos" alt="Aprendizado Nós">
+            <img src="https://via.placeholder.com/400x300?text=Exploracao+Ar" alt="Exploração Aérea">
+            <img src="https://via.placeholder.com/400x300?text=Formacao+Lideres" alt="Formação de Líderes">
+            <img src="https://via.placeholder.com/400x300?text=Confraternizacao+Grupo" alt="Confraternização do Grupo">
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 5º Grupo Escoteiro do Ar Pinto Martins. Todos os direitos reservados.</p>
+        <p>Desenvolvido com o espírito escoteiro | <a href="https://www.escoteiros.org.br/" target="_blank">Escoteiros do Brasil</a></p>
+    </footer>
+
+</body>
+</html>
